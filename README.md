@@ -1,7 +1,8 @@
 # Rate limiter
 
 A small Java library that limits how often something may happen, shared between servers through Redis.
-Used by [url-shortener-api](https://github.com/Pratham-cpp/url-shortener-api).
+Meant for [url-shortener-api](https://github.com/Pratham-cpp/url-shortener-api) and
+[ticket-booking-api](https://github.com/Pratham-cpp/ticket-booking-api); neither is connected yet, see [PLAN.md](PLAN.md).
 
 **Status: skeleton.** The project, the Redis test setup and CI work. The algorithm is not written yet and
 throws `UnsupportedOperationException`; its tests are disabled. See [GUIDE.md](GUIDE.md).
