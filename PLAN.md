@@ -29,15 +29,15 @@ a required constructor argument: `new RedisRateLimiter(redis, "shortener")` and 
 
 ## Phase 1: the library
 
-- [ ] Add the prefix to the constructor
-- [ ] `rate_limiter.lua` and `RedisRateLimiter` (see [GUIDE.md](GUIDE.md))
-- [ ] The five tests, including the concurrent one, plus: two prefixes do not affect each other
+- [x] Add the prefix to the constructor
+- [x] `rate_limiter.lua` and `RedisRateLimiter` (see [GUIDE.md](GUIDE.md))
+- [x] The five tests, including the concurrent one, plus: two prefixes do not affect each other
 
 Done when: `./mvnw verify` passes with no disabled test.
 
 ## Phase 2: publish
 
-- [ ] `jitpack.yml`: Java 21, and build without tests, because they need Docker (CI has already run them)
+- [x] `jitpack.yml`: Java 21, and build without tests, because they need Docker (CI has already run them)
 - [ ] Check the whole Git history for secrets, then make the repository public
 - [ ] Tag `v0.1.0` and check that JitPack builds it
 

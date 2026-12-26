@@ -1,0 +1,5 @@
+jdk:
+  - openjdk21
+install:
+  # The tests need Docker, which JitPack does not have. CI has already run them.
+  - ./mvnw -B -ntp install -DskipTests
